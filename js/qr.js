@@ -42,9 +42,7 @@ const QRPage = {
 
     if (this.type === "component") {
 
-        qrData = CONFIG.APP_URL
-            ? `${CONFIG.APP_URL}/${ROUTES.COMPONENT}?taskId=${encodeURIComponent(this.id)}`
-            : `${ROUTES.COMPONENT}?taskId=${encodeURIComponent(this.id)}`;
+        qrData = `https://adriel31-dotcom.github.io/TrackLab/${ROUTES.COMPONENT}?taskId=${encodeURIComponent(this.id)}`;
 
     }
 
@@ -58,13 +56,9 @@ const QRPage = {
     }
 
     new QRCode(document.getElementById("qrcode"), {
-
         text: qrData,
-
         width: 200,
-
         height: 200
-
     });
 
 },
