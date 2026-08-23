@@ -304,7 +304,7 @@ const ComponentPage = {
                     },
 
                     body: JSON.stringify({
-                        taskId: taskId
+                        taskId: this.component?.taskId || taskId
                     })
                 }
             );
