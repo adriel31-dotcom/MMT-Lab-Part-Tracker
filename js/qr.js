@@ -42,7 +42,7 @@ const QRPage = {
 
     if (this.type === "component") {
 
-        qrData = `https://adriel31-dotcom.github.io/TrackLab/${ROUTES.COMPONENT}?taskId=${encodeURIComponent(this.id)}`;
+        qrData = `https://adriel31-dotcom.github.io/MMT-Lab-Part-Tracker/${ROUTES.COMPONENT}?taskId=${encodeURIComponent(this.id)}`;
 
     }
 
