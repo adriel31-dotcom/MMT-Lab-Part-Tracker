@@ -243,7 +243,7 @@ registerBtn.addEventListener("click", async function () {
 
         console.error(error);
 
-        alert("Unable to connect to the TrackLab server.");
+        alert("Unable to connect to the MMT Lab Part Tracker server.");
 
     }
 

@@ -261,7 +261,7 @@ function editLocation(index) {
         area: document.getElementById("editLocationArea").value.trim(),
         zone: document.getElementById("editLocationZone").value.trim(),
         active: document.getElementById("editLocationActive").checked,
-        remarks: "Updated from TrackLab Manage Locations"
+        remarks: "Updated from MMT Lab Part Tracker Manage Locations"
     };
 
     console.log("Updating location:", updatedLocation);
@@ -438,7 +438,7 @@ function addLocation() {
             .getElementById("addLocationActive")
             .checked,
 
-        remarks: "Created from TrackLab Manage Locations"
+        remarks: "Created from MMT Lab Part Tracker Manage Locations"
     };
 
     console.log("Creating location:", newLocation);
